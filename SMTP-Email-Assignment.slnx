@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/GmailSmtpClient/GmailSmtpClient.csproj" />
+  <Project Path="tests/GmailSmtpClient.Tests/GmailSmtpClient.Tests.csproj" />
+</Solution>
